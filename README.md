@@ -303,20 +303,4 @@ Muhammad Abubakar
 - Portfolio: [muhammad-abubakar147.netlify.app](https://muhammad-abubakar147.netlify.app)-->
 
 
-# 🧩 Mini-Projects
-
-<div align="center">
-
-![GitHub repo size](https://img.shields.io/github/repo-size/Muhammad-Abubakar147/Mini-Projects?style=flat-square&color=blue)
-![GitHub last commit](https://img.shields.io/github/last-commit/Muhammad-Abubakar147/Mini-Projects?style=flat-square&color=green)
-![GitHub language count](https://img.shields.io/github/languages/count/Muhammad-Abubakar147/Mini-Projects?style=flat-square&color=orange)
-![GitHub stars](https://img.shields.io/github/stars/Muhammad-Abubakar147/Mini-Projects?style=flat-square&color=yellow)
-![GitHub forks](https://img.shields.io/github/forks/Muhammad-Abubakar147/Mini-Projects?style=flat-square&color=blueviolet)
-
-**A growing collection of practical programming projects built for learning, experimentation, and skill development.**
-
-</div>
-
----
-
 
