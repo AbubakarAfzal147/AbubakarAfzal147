@@ -304,3 +304,273 @@ Muhammad Abubakar
 
 
 
+
+# 🤖 100 Days of Machine Learning
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Focus-Machine%20Learning-blueviolet?style=flat-square)
+![Data Science](https://img.shields.io/badge/Field-Data%20Science-009688?style=flat-square)
+![Learning Journey](https://img.shields.io/badge/Duration-100%20Days-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square)
+
+**A structured 100-day journey through Machine Learning — covering class material, practical examples, hands-on practice, and real-world projects.**
+
+[Explore the Repository](https://github.com/Muhammad-Abubakar147/machine-larning) · [Connect on GitHub](https://github.com/Muhammad-Abubakar147)
+
+</div>
+
+---
+
+## 📌 About This Repository
+
+This repository contains my class material, notes, code examples, practice work, and projects as I learn **Machine Learning over 100 days**.
+
+Each day is intended to include:
+
+- Class material and concepts  
+- Practical code examples  
+- Real-time examples  
+- Hands-on exercises  
+- Notes and references  
+- Mini projects, where applicable  
+
+The repository is designed to document my learning progress while building a strong foundation in Python, data handling, machine learning algorithms, model evaluation, and practical AI applications.
+
+> **Note:** This is a learning-focused repository. Materials and projects will be added progressively as the journey continues.
+
+---
+
+## 🎯 Learning Goals
+
+By the end of this journey, I aim to:
+
+- Understand core Machine Learning concepts  
+- Strengthen Python programming skills  
+- Work with datasets and real-world examples  
+- Learn data preprocessing and feature engineering  
+- Understand supervised and unsupervised learning concepts  
+- Build and evaluate Machine Learning models  
+- Apply Machine Learning through practical projects  
+- Develop a portfolio of hands-on learning work  
+
+---
+
+## 📑 Table of Contents
+
+- [Repository Structure](#repository-structure)
+- [Learning Roadmap](#learning-roadmap)
+- [Daily Classes](#daily-classes)
+- [Projects](#projects)
+- [Real-Time Examples](#real-time-examples)
+- [Technologies & Tools](#technologies--tools)
+- [How to Use This Repository](#how-to-use-this-repository)
+- [Progress Tracker](#progress-tracker)
+- [Connect With Me](#connect-with-me)
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+machine-larning/
+│
+├── README.md
+│
+├── Day-01/
+│   ├── class-material/
+│   ├── examples/
+│   ├── practice/
+│   └── README.md
+│
+├── Day-02/
+│   ├── class-material/
+│   ├── examples/
+│   ├── practice/
+│   └── README.md
+│
+├── Day-03/
+│   ├── class-material/
+│   ├── examples/
+│   ├── practice/
+│   └── README.md
+│
+├── Projects/
+│   └── project-name/
+│       ├── README.md
+│       ├── notebooks/
+│       ├── data/
+│       └── source-code/
+│
+└── Resources/
+    ├── notes/
+    ├── datasets/
+    └── references/
+```
+
+> Add a new `Day-XX` folder for every class. Keep class notes, examples, practice files, and a short daily `README.md` inside the relevant folder.
+
+---
+
+## 🗺️ Learning Roadmap
+
+The exact daily syllabus will be updated as classes are completed. The roadmap below provides a flexible structure for organizing the 100-day journey.
+
+| Phase | Focus Area | Possible Topics |
+|---|---|---|
+| **Phase 1** | Foundations | Python, NumPy, Pandas, data handling, and basic statistics |
+| **Phase 2** | Data Preparation | Data cleaning, preprocessing, feature engineering, and visualization |
+| **Phase 3** | Supervised Learning | Regression, classification, decision trees, and model evaluation |
+| **Phase 4** | Unsupervised Learning | Clustering, dimensionality reduction, and pattern discovery |
+| **Phase 5** | Practical ML | Model training, validation, improvement, and deployment concepts |
+| **Phase 6** | Projects | End-to-end Machine Learning projects and real-world applications |
+
+> This roadmap will be refined based on the actual class material covered during the 100 days.
+
+---
+
+## 📅 Daily Classes
+
+Each completed day will be added below with its class material, examples, and practice work.
+
+| Day | Topic | Class Material | Real-Time Examples | Practice |
+|---:|---|---|---|---|
+| 01 | `Topic Name` | [View Material](./Day-01/class-material/) | [View Examples](./Day-01/examples/) | [View Practice](./Day-01/practice/) |
+| 02 | `Topic Name` | [View Material](./Day-02/class-material/) | [View Examples](./Day-02/examples/) | [View Practice](./Day-02/practice/) |
+| 03 | `Topic Name` | [View Material](./Day-03/class-material/) | [View Examples](./Day-03/examples/) | [View Practice](./Day-03/practice/) |
+
+### Daily Folder Template
+
+Create the following structure for every new class:
+
+```text
+Day-XX/
+│
+├── class-material/
+│   └── class-notes.pdf
+│
+├── examples/
+│   └── real-time-example.ipynb
+│
+├── practice/
+│   └── practice-code.py
+│
+└── README.md
+```
+
+---
+
+## 💼 Projects
+
+Practical projects will be added as they are completed during the learning journey.
+
+| Project Name | Domain | Technologies Used | Description | Project Link |
+|---|---|---|---|---|
+| `Project Name` | `Machine Learning / Data Science` | `Python, Pandas, Scikit-learn` | Short, factual description of the project. | [View Project](./Projects/project-name/) |
+
+---
+
+## 🌍 Real-Time Examples
+
+Real-time examples will demonstrate how Machine Learning concepts can be applied to practical scenarios.
+
+| Example | Related Concept | Description | Link |
+|---|---|---|---|
+| `Example Name` | `Machine Learning Concept` | Brief description of the real-world use case. | [View Example](./Day-XX/examples/) |
+
+---
+
+## 🛠️ Technologies & Tools
+
+| Area | Tools & Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Handling | Pandas, NumPy |
+| Machine Learning | Scikit-learn |
+| Notebooks | Jupyter Notebook |
+| Version Control | Git, GitHub |
+
+Technologies will be updated as they are actually used in the class material and projects.
+
+---
+
+## 🚀 How to Use This Repository
+
+### 1. Clone the Repository
+
+```bash
+git clone [https://github.com/Muhammad-Abubakar147/machine-larning.git](https://github.com/Muhammad-Abubakar147/machine-larning.git)
+cd machine-larning
+```
+
+### 2. Explore a Day
+
+Open the relevant `Day-XX` folder and review:
+
+- Class material  
+- Code examples  
+- Real-time examples  
+- Practice exercises  
+- Daily notes  
+
+### 3. Install Dependencies
+
+If a project or class includes a `requirements.txt` file, install its dependencies using:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Run Python Files
+
+```bash
+python file-name.py
+```
+
+### 5. Open Jupyter Notebooks
+
+```bash
+jupyter notebook
+```
+
+Always check the individual day or project `README.md` for specific setup instructions.
+
+---
+
+## ✅ Progress Tracker
+
+This repository is a continuous work in progress. Days and projects will be marked as completed only after their material has been added.
+
+- [ ] Day 01 completed  
+- [ ] Day 02 completed  
+- [ ] Day 03 completed  
+- [ ] First project completed  
+- [ ] 100-day journey completed  
+
+---
+
+## 🤝 Contribution & Feedback
+
+Suggestions, corrections, and learning-resource recommendations are welcome.
+
+If you find an issue or have feedback, please open an [Issue](https://github.com/Muhammad-Abubakar147/machine-larning/issues).
+
+---
+
+## 🔗 Connect With Me
+
+| Platform | Profile |
+|---|---|
+| GitHub | [Muhammad-Abubakar147](https://github.com/Muhammad-Abubakar147) |
+| LinkedIn | [muhammadabubakar147](https://www.linkedin.com/in/muhammadabubakar147/) |
+
+---
+
+<div align="center">
+
+**Learning Machine Learning one day, one concept, and one project at a time.**
+
+If you find this repository useful, please consider giving it a ⭐.
+
+</div>
